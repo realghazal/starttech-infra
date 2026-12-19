@@ -1,0 +1,5 @@
+aws_region = "us-east-1"
+student_id = "ALT-SOE-BAR-026-0036"
+frontend_bucket_name = "starttech-frontend-bucket-altsoe-bar-026-0036"
+# Set this after the AWS Load Balancer Controller provisions the backend ALB.
+alb_dns_name = ""
